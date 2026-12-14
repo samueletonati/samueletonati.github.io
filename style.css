@@ -213,3 +213,4 @@ footer { border-top: 1px solid var(--line); }
   .rows a { grid-template-columns: 5rem 1fr auto; }
   .rows .v { font-size: .78rem; overflow-wrap: anywhere; }
 }
+.card .tag { margin-bottom: .9rem; }
