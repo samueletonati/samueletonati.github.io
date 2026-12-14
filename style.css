@@ -87,3 +87,4 @@ footer p { margin: 0; }
   .top nav { gap: .8rem; font-size: .88rem; }
   .pubs li { grid-template-columns: 1fr; gap: .1rem; }
 }
+.portrait { display: block; width: 8rem; height: 8rem; border-radius: 50%; object-fit: cover; margin: 0 0 1.5rem; border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--line), 0 6px 20px rgba(0, 0, 0, .12); }
