@@ -8,13 +8,20 @@
   <meta property="og:title" content="Samuele Tonati · AI Researcher">
   <meta property="og:description" content="Explainable AI, counterfactual explanations, privacy-preserving synthetic data, human-AI collaboration.">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="photo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Samuele Tonati",
     "jobTitle": "AI Researcher",
+    "image": "https://samueletonati.github.io/photo.svg",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Scuola Normale Superiore" },
     "knowsAbout": ["Explainable AI", "Counterfactual explanations", "Synthetic data", "Human-AI collaboration"],
     "sameAs": ["https://orcid.org/0009-0006-8080-6478", "https://github.com/samueletonati"]
@@ -25,116 +32,127 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
-    <a class="brand" href="#top">S. Tonati</a>
-    <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#links">Links</a>
-    </nav>
+    <div class="top-inner">
+      <a class="brand" href="#top"><span class="dot"></span>Samuele Tonati</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
-      <img class="portrait" src="photo.svg" alt="Portrait of Samuele Tonati" width="128" height="128">
-      <p class="kicker">AI Researcher</p>
-      <h1>Samuele Tonati</h1>
-      <p class="lead">I work on explainable AI: making machine learning decisions understandable, actionable, and privacy-aware.</p>
-      <p class="affil">Scuola Normale Superiore &middot; Pisa, Italy</p>
-      <p class="cta">
-        <a class="btn" href="#publications">Publications</a>
-        <a class="btn ghost" href="https://github.com/samueletonati" rel="me noopener">GitHub</a>
-        <a class="btn ghost" href="https://orcid.org/0009-0006-8080-6478" rel="me noopener">ORCID</a>
-      </p>
+      <div class="hero-text">
+        <p class="eyebrow"><span class="pulse"></span>AI Researcher &middot; Explainable AI</p>
+        <h1>Samuele Tonati</h1>
+        <p class="lead">I study how to make machine learning decisions <em>understandable</em>, <em>actionable</em> and <em>privacy-aware</em>.</p>
+        <p class="affil">Scuola Normale Superiore &nbsp;/&nbsp; Pisa, Italy</p>
+        <div class="cta">
+          <a class="btn primary" href="#publications">View publications</a>
+          <a class="btn" href="https://github.com/samueletonati" rel="me noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn" href="https://orcid.org/0009-0006-8080-6478" rel="me noopener">ORCID <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="photo.svg" alt="Portrait of Samuele Tonati" width="256" height="256">
+      </figure>
     </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>
-        I am a researcher in artificial intelligence with a focus on explainability. My work studies how
-        counterfactual explanations can tell people what would need to change to alter a model&rsquo;s prediction,
-        how to make those explanations more consistent and useful, and how they behave when the underlying data is
-        synthetic and privacy-preserving.
-      </p>
-      <p>
-        More recently I have been looking at the human side of explainable AI: how interaction and explanation type
-        shape the way people collaborate with AI systems when making decisions, using fake news detection as a
-        testbed.
-      </p>
+    <section class="block" id="about">
+      <h2 class="label"><span>01</span>About</h2>
+      <div class="content prose">
+        <p>
+          I am a researcher in artificial intelligence focused on <strong>explainability</strong>. My work studies how
+          counterfactual explanations can tell people what would need to change to alter a model&rsquo;s prediction,
+          how to make those explanations more consistent and useful, and how they behave when the underlying data is
+          synthetic and privacy-preserving.
+        </p>
+        <p>
+          More recently I have turned to the human side of explainable AI: how interaction and explanation type
+          shape the way people collaborate with AI systems when making decisions, using fake news detection as a
+          testbed.
+        </p>
+      </div>
     </section>
 
-    <section id="research">
-      <h2>Research interests</h2>
-      <ul class="cards">
-        <li>
+    <section class="block" id="research">
+      <h2 class="label"><span>02</span>Research</h2>
+      <ul class="content grid">
+        <li class="card">
           <h3>Counterfactual explanations</h3>
-          <p>Ensembles of counterfactual generators ranked by tunable scoring functions that balance quality, plausibility and coherence.</p>
+          <p>Ensembles of counterfactual generators, ranked by tunable scoring functions that balance quality, plausibility and coherence.</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Privacy-preserving synthetic data</h3>
-          <p>Producing reliable explanations when real data cannot be shared, as in outsourced prediction scenarios.</p>
+          <p>Reliable explanations when real data cannot be shared, as in outsourced prediction scenarios.</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Human&ndash;AI collaboration</h3>
           <p>How explanation and interaction design affect AI-assisted decision-making.</p>
         </li>
-        <li>
+        <li class="card">
           <h3>Applications</h3>
           <p>Customer churn analysis and fake news detection as concrete, high-stakes settings for XAI.</p>
         </li>
       </ul>
     </section>
 
-    <section id="publications">
-      <h2>Publications</h2>
-      <ol class="pubs">
+    <section class="block" id="publications">
+      <h2 class="label"><span>03</span>Publications</h2>
+      <ol class="content pubs">
         <li>
           <span class="year">2026</span>
-          <div>
-            <p class="title">Effects of Interaction and Explanation Type on Human-AI Collaboration for Fake News Detection</p>
-            <p class="venue"><em>IEEE Access</em></p>
-            <p class="plinks"><a href="https://doi.org/10.1109/ACCESS.2026.3680313" rel="noopener">DOI</a></p>
+          <div class="pub">
+            <a class="title" href="https://doi.org/10.1109/ACCESS.2026.3680313" rel="noopener">Effects of Interaction and Explanation Type on Human-AI Collaboration for Fake News Detection</a>
+            <p class="meta"><span class="venue">IEEE Access</span></p>
+            <p class="links"><a href="https://doi.org/10.1109/ACCESS.2026.3680313" rel="noopener">DOI &#8599;</a></p>
           </div>
         </li>
         <li>
           <span class="year">2025</span>
-          <div>
-            <p class="title">Counterfactual Ensembles for Interpretable Churn Prediction: From Real-World to Privacy-Preserving Synthetic Data</p>
-            <p class="authors"><strong>S. Tonati</strong>, M. Di Vece, F. Giannotti, R. Pellungrini</p>
-            <p class="venue"><em>Machine Learning</em>, 114(10), 230</p>
-            <p class="plinks"><a href="https://doi.org/10.1007/s10994-025-06880-4" rel="noopener">DOI</a> &middot; <a href="https://github.com/samueletonati/Counterfactual-Ensembles-For-Churn-Prediction" rel="noopener">Code</a></p>
+          <div class="pub">
+            <a class="title" href="https://doi.org/10.1007/s10994-025-06880-4" rel="noopener">Counterfactual Ensembles for Interpretable Churn Prediction: From Real-World to Privacy-Preserving Synthetic Data</a>
+            <p class="authors"><b>S. Tonati</b>, M. Di Vece, F. Giannotti, R. Pellungrini</p>
+            <p class="meta"><span class="venue">Machine Learning</span> 114(10), 230</p>
+            <p class="links"><a href="https://doi.org/10.1007/s10994-025-06880-4" rel="noopener">DOI &#8599;</a><a href="https://github.com/samueletonati/Counterfactual-Ensembles-For-Churn-Prediction" rel="noopener">Code &#8599;</a></p>
           </div>
         </li>
         <li>
           <span class="year">2025</span>
-          <div>
-            <p class="title">AI-Assisted Decision-Making with XAI: A Fake News Detection Use Case</p>
-            <p class="venue">Proceedings of the 4th International Conference on Hybrid Human-Artificial Intelligence (HHAI)</p>
-            <p class="plinks"><a href="https://doi.org/10.3233/FAIA250664" rel="noopener">DOI</a></p>
+          <div class="pub">
+            <a class="title" href="https://doi.org/10.3233/FAIA250664" rel="noopener">AI-Assisted Decision-Making with XAI: A Fake News Detection Use Case</a>
+            <p class="meta"><span class="venue">HHAI 2025</span> 4th International Conference on Hybrid Human-Artificial Intelligence</p>
+            <p class="links"><a href="https://doi.org/10.3233/FAIA250664" rel="noopener">DOI &#8599;</a></p>
           </div>
         </li>
         <li>
           <span class="year">2024</span>
-          <div>
-            <p class="title">Ensemble Counterfactual Explanations for Churn Analysis</p>
-            <p class="venue">Discovery Science &ndash; 27th International Conference</p>
-            <p class="plinks"><a href="https://doi.org/10.1007/978-3-031-78980-9_21" rel="noopener">DOI</a> &middot; <a href="https://github.com/samueletonati/Ensemble-Counterfactual-Explanations-for-Churn-Analysis" rel="noopener">Code</a></p>
+          <div class="pub">
+            <a class="title" href="https://doi.org/10.1007/978-3-031-78980-9_21" rel="noopener">Ensemble Counterfactual Explanations for Churn Analysis</a>
+            <p class="meta"><span class="venue">Discovery Science</span> 27th International Conference</p>
+            <p class="links"><a href="https://doi.org/10.1007/978-3-031-78980-9_21" rel="noopener">DOI &#8599;</a><a href="https://github.com/samueletonati/Ensemble-Counterfactual-Explanations-for-Churn-Analysis" rel="noopener">Code &#8599;</a></p>
           </div>
         </li>
       </ol>
     </section>
 
-    <section id="links">
-      <h2>Links</h2>
-      <ul class="linklist">
-        <li><a href="https://github.com/samueletonati" rel="me noopener">GitHub &middot; samueletonati</a></li>
-        <li><a href="https://orcid.org/0009-0006-8080-6478" rel="me noopener">ORCID &middot; 0009-0006-8080-6478</a></li>
+    <section class="block" id="contact">
+      <h2 class="label"><span>04</span>Contact</h2>
+      <ul class="content rows">
+        <li><a href="https://github.com/samueletonati" rel="me noopener"><span>GitHub</span><span class="v">samueletonati</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://orcid.org/0009-0006-8080-6478" rel="me noopener"><span>ORCID</span><span class="v">0009-0006-8080-6478</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>&copy; <span id="y">2026</span> Samuele Tonati</p>
+    <div class="foot-inner">
+      <span>&copy; <span id="y">2026</span> Samuele Tonati</span>
+      <a href="#top">Back to top &#8593;</a>
+    </div>
   </footer>
   <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
