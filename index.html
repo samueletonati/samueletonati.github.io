@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Samuele Tonati · AI Researcher</title>
-  <meta name="description" content="Samuele Tonati is an AI researcher working on explainable AI: counterfactual explanations, privacy-preserving synthetic data, and human-AI collaboration.">
+  <meta name="description" content="Samuele Tonati is an AI researcher working on LLM interpretability, AI refusal and the linguistic properties of language models, with a PhD in explainable AI.">
   <meta property="og:title" content="Samuele Tonati · AI Researcher">
-  <meta property="og:description" content="Explainable AI, counterfactual explanations, privacy-preserving synthetic data, human-AI collaboration.">
+  <meta property="og:description" content="LLM interpretability, AI refusal, linguistic properties of LLMs, explainable AI.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,7 +23,7 @@
     "jobTitle": "AI Researcher",
     "image": "https://samueletonati.github.io/photo.svg",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Scuola Normale Superiore" },
-    "knowsAbout": ["Explainable AI", "Counterfactual explanations", "Synthetic data", "Human-AI collaboration"],
+    "knowsAbout": ["LLM interpretability", "AI refusal", "Explainable AI", "Counterfactual explanations", "Synthetic data", "Human-AI collaboration"],
     "sameAs": ["https://orcid.org/0009-0006-8080-6478", "https://github.com/samueletonati"]
   }
   </script>
@@ -46,9 +46,9 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-text">
-        <p class="eyebrow"><span class="pulse"></span>AI Researcher &middot; Explainable AI</p>
+        <p class="eyebrow"><span class="pulse"></span>AI Researcher &middot; LLM Interpretability</p>
         <h1>Samuele Tonati</h1>
-        <p class="lead">I study how to make machine learning decisions <em>understandable</em>, <em>actionable</em> and <em>privacy-aware</em>.</p>
+        <p class="lead">I study how AI systems reach their decisions, and how to make them <em>understandable</em> to the people who rely on them.</p>
         <p class="affil">Scuola Normale Superiore &nbsp;/&nbsp; Pisa, Italy</p>
         <div class="cta">
           <a class="btn primary" href="#publications">View publications</a>
@@ -65,16 +65,15 @@
       <h2 class="label"><span>01</span>About</h2>
       <div class="content prose">
         <p>
-          I am a researcher in artificial intelligence focused on <strong>explainability</strong>. My work studies how
-          counterfactual explanations can tell people what would need to change to alter a model&rsquo;s prediction,
-          how to make those explanations more consistent and useful, and how they behave when the underlying data is
-          synthetic and privacy-preserving.
+          I am an AI researcher working at the intersection of explainability and large language models.
+          I did my PhD in <strong>explainable AI</strong>, focusing on counterfactual explanations for AI-assisted
+          decision-making: how to generate counterfactuals that are consistent, plausible and actionable, how they
+          hold up on privacy-preserving synthetic data, and how explanations shape the way people work with AI systems.
         </p>
         <p>
-          More recently my focus has shifted to <strong>mechanistic interpretability</strong>: understanding how neural
-          networks compute by reverse-engineering the internal mechanisms behind their behavior. Along the way, I have
-          also studied how interaction and explanation type shape human&ndash;AI collaboration in decision-making, using
-          fake news detection as a testbed.
+          More recently I have turned to <strong>large language models and interpretability</strong>. My current work
+          looks at why and how models refuse requests, and at the linguistic properties of LLMs: what structure in
+          language they capture, and how it surfaces in their behavior.
         </p>
       </div>
     </section>
@@ -83,20 +82,24 @@
       <h2 class="label"><span>02</span>Research</h2>
       <ul class="content grid">
         <li class="card">
+          <p class="tag"><span class="venue">Current</span></p>
+          <h3>AI refusal</h3>
+          <p>Why and how language models decline requests, and what drives refusal behavior.</p>
+        </li>
+        <li class="card">
+          <p class="tag"><span class="venue">Current</span></p>
+          <h3>Linguistic properties of LLMs</h3>
+          <p>What linguistic structure large language models capture, and how it shows up in what they produce.</p>
+        </li>
+        <li class="card">
+          <p class="tag"><span class="venue">PhD</span></p>
           <h3>Counterfactual explanations</h3>
-          <p>Ensembles of counterfactual generators, ranked by tunable scoring functions that balance quality, plausibility and coherence.</p>
+          <p>Ensembles of counterfactual generators ranked by tunable scoring, on real and privacy-preserving synthetic data.</p>
         </li>
         <li class="card">
-          <h3>Privacy-preserving synthetic data</h3>
-          <p>Reliable explanations when real data cannot be shared, as in outsourced prediction scenarios.</p>
-        </li>
-        <li class="card">
-          <h3>Human&ndash;AI collaboration</h3>
-          <p>How explanation and interaction design affect AI-assisted decision-making.</p>
-        </li>
-        <li class="card">
-          <h3>Applications</h3>
-          <p>Customer churn analysis and fake news detection as concrete, high-stakes settings for XAI.</p>
+          <p class="tag"><span class="venue">PhD</span></p>
+          <h3>AI-assisted decision-making</h3>
+          <p>How explanation and interaction design affect human&ndash;AI collaboration, from churn analysis to fake news detection.</p>
         </li>
       </ul>
     </section>
