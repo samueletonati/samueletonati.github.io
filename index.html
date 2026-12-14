@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -23,8 +23,8 @@
     "jobTitle": "AI Researcher",
     "image": "https://samueletonati.github.io/photo.svg",
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Scuola Normale Superiore" },
-    "knowsAbout": ["LLM interpretability", "AI refusal", "Explainable AI", "Counterfactual explanations", "Synthetic data", "Human-AI collaboration"],
-    "sameAs": ["https://orcid.org/0009-0006-8080-6478", "https://github.com/samueletonati"]
+    "knowsAbout": ["LLM interpretability", "AI refusal", "Explainable AI", "Counterfactual explanations", "Linguistic properties of LLMs"],
+    "sameAs": ["https://scholar.google.com/citations?user=JhYisrQAAAAJ", "https://www.linkedin.com/in/samuele-tonati/", "https://github.com/samueletonati", "https://orcid.org/0009-0006-8080-6478"]
   }
   </script>
 </head>
@@ -52,8 +52,9 @@
         <p class="affil">Scuola Normale Superiore &nbsp;/&nbsp; Pisa, Italy</p>
         <div class="cta">
           <a class="btn primary" href="#publications">View publications</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=JhYisrQAAAAJ" rel="me noopener">Scholar <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn" href="https://www.linkedin.com/in/samuele-tonati/" rel="me noopener">LinkedIn <span aria-hidden="true">&#8599;</span></a>
           <a class="btn" href="https://github.com/samueletonati" rel="me noopener">GitHub <span aria-hidden="true">&#8599;</span></a>
-          <a class="btn" href="https://orcid.org/0009-0006-8080-6478" rel="me noopener">ORCID <span aria-hidden="true">&#8599;</span></a>
         </div>
       </div>
       <figure class="hero-photo">
@@ -65,15 +66,16 @@
       <h2 class="label"><span>01</span>About</h2>
       <div class="content prose">
         <p>
-          I am an AI researcher working at the intersection of explainability and large language models.
-          I did my PhD in <strong>explainable AI</strong>, focusing on counterfactual explanations for AI-assisted
-          decision-making: how to generate counterfactuals that are consistent, plausible and actionable, how they
-          hold up on privacy-preserving synthetic data, and how explanations shape the way people work with AI systems.
+          I am an AI researcher working on the interpretability of large language models. I did my PhD in
+          <strong>explainable AI</strong>, focusing on counterfactual explanations for AI-assisted decision-making:
+          how to generate counterfactuals that are consistent, plausible and actionable, including on
+          privacy-preserving synthetic data.
         </p>
         <p>
-          More recently I have turned to <strong>large language models and interpretability</strong>. My current work
-          looks at why and how models refuse requests, and at the linguistic properties of LLMs: what structure in
-          language they capture, and how it surfaces in their behavior.
+          More recently my research has moved to <strong>large language models and interpretability</strong>.
+          I study why and how LLMs refuse requests, and the linguistic properties of language models: what structure
+          in language they capture, and how it shapes their behavior. I am also interested in language models that
+          can explain their own predictions, for example by generating counterfactual text.
         </p>
       </div>
     </section>
@@ -82,24 +84,16 @@
       <h2 class="label"><span>02</span>Research</h2>
       <ul class="content grid">
         <li class="card">
-          <p class="tag"><span class="venue">Current</span></p>
           <h3>AI refusal</h3>
           <p>Why and how language models decline requests, and what drives refusal behavior.</p>
         </li>
         <li class="card">
-          <p class="tag"><span class="venue">Current</span></p>
           <h3>Linguistic properties of LLMs</h3>
           <p>What linguistic structure large language models capture, and how it shows up in what they produce.</p>
         </li>
         <li class="card">
-          <p class="tag"><span class="venue">PhD</span></p>
-          <h3>Counterfactual explanations</h3>
-          <p>Ensembles of counterfactual generators ranked by tunable scoring, on real and privacy-preserving synthetic data.</p>
-        </li>
-        <li class="card">
-          <p class="tag"><span class="venue">PhD</span></p>
-          <h3>AI-assisted decision-making</h3>
-          <p>How explanation and interaction design affect human&ndash;AI collaboration, from churn analysis to fake news detection.</p>
+          <h3>Self-explaining language models</h3>
+          <p>Language models that classify text and explain their predictions by generating counterfactuals.</p>
         </li>
       </ul>
     </section>
@@ -111,8 +105,18 @@
           <span class="year">2026</span>
           <div class="pub">
             <a class="title" href="https://doi.org/10.1109/ACCESS.2026.3680313" rel="noopener">Effects of Interaction and Explanation Type on Human-AI Collaboration for Fake News Detection</a>
-            <p class="meta"><span class="venue">IEEE Access</span></p>
+            <p class="authors">R. de Brito Duarte, <b>S. Tonati</b>, S. Mu&ntilde;oz, J. Campos, F. Giannotti, R. Prada</p>
+            <p class="meta"><span class="venue">IEEE Access</span> 14, 54127&ndash;54147</p>
             <p class="links"><a href="https://doi.org/10.1109/ACCESS.2026.3680313" rel="noopener">DOI &#8599;</a></p>
+          </div>
+        </li>
+        <li>
+          <span class="year">2026</span>
+          <div class="pub">
+            <a class="title" href="https://doi.org/10.1016/j.procs.2026.09.265" rel="noopener">Supervised Counterfactual Text Explanations via Control Token Conditioning</a>
+            <p class="authors"><b>S. Tonati</b>, S. Mu&ntilde;oz, R. Pellungrini, F. Giannotti</p>
+            <p class="meta"><span class="venue">Procedia Computer Science</span> 292, 1896&ndash;1905</p>
+            <p class="links"><a href="https://doi.org/10.1016/j.procs.2026.09.265" rel="noopener">DOI &#8599;</a></p>
           </div>
         </li>
         <li>
@@ -128,7 +132,8 @@
           <span class="year">2025</span>
           <div class="pub">
             <a class="title" href="https://doi.org/10.3233/FAIA250664" rel="noopener">AI-Assisted Decision-Making with XAI: A Fake News Detection Use Case</a>
-            <p class="meta"><span class="venue">HHAI 2025</span> 4th International Conference on Hybrid Human-Artificial Intelligence</p>
+            <p class="authors">R. de Brito Duarte, <b>S. Tonati</b>, S. Mu&ntilde;oz, J. Campos, R. Prada</p>
+            <p class="meta"><span class="venue">HHAI 2025</span> Hybrid Human-Artificial Intelligence</p>
             <p class="links"><a href="https://doi.org/10.3233/FAIA250664" rel="noopener">DOI &#8599;</a></p>
           </div>
         </li>
@@ -136,7 +141,8 @@
           <span class="year">2024</span>
           <div class="pub">
             <a class="title" href="https://doi.org/10.1007/978-3-031-78980-9_21" rel="noopener">Ensemble Counterfactual Explanations for Churn Analysis</a>
-            <p class="meta"><span class="venue">Discovery Science</span> 27th International Conference</p>
+            <p class="authors"><b>S. Tonati</b>, M. Di Vece, R. Pellungrini, F. Giannotti</p>
+            <p class="meta"><span class="venue">Discovery Science 2024</span> LNCS</p>
             <p class="links"><a href="https://doi.org/10.1007/978-3-031-78980-9_21" rel="noopener">DOI &#8599;</a><a href="https://github.com/samueletonati/Ensemble-Counterfactual-Explanations-for-Churn-Analysis" rel="noopener">Code &#8599;</a></p>
           </div>
         </li>
@@ -146,6 +152,8 @@
     <section class="block" id="contact">
       <h2 class="label"><span>04</span>Contact</h2>
       <ul class="content rows">
+        <li><a href="https://scholar.google.com/citations?user=JhYisrQAAAAJ" rel="me noopener"><span>Scholar</span><span class="v">Google Scholar</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.linkedin.com/in/samuele-tonati/" rel="me noopener"><span>LinkedIn</span><span class="v">samuele-tonati</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
         <li><a href="https://github.com/samueletonati" rel="me noopener"><span>GitHub</span><span class="v">samueletonati</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
         <li><a href="https://orcid.org/0009-0006-8080-6478" rel="me noopener"><span>ORCID</span><span class="v">0009-0006-8080-6478</span><span class="arr" aria-hidden="true">&#8599;</span></a></li>
       </ul>
