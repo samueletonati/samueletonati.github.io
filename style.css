@@ -130,7 +130,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 2rem; }
 .prose strong { color: var(--fg); font-weight: 600; }
 
 /* Research cards */
-.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
 .card { background: var(--surface); padding: 1.75rem; transition: background .25s var(--ease); }
 .card:hover { background: var(--accent-soft); }
 .card h3 { margin: 0 0 .5rem; font-size: 1rem; font-weight: 600; letter-spacing: -.01em; }
