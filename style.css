@@ -214,5 +214,9 @@ footer { border-top: 1px solid var(--line); }
   .rows .v { font-size: .78rem; overflow-wrap: anywhere; }
 }
 .card .tag { margin-bottom: .9rem; }
-.quip { margin-top: .9rem; font-size: .95rem; font-style: italic; color: var(--muted); letter-spacing: -.005em; }
+.quip { margin-top: 1rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.quip::before { content: "// "; color: var(--accent); }
+.quip::after { content: ""; display: inline-block; width: .5em; height: 1em; margin-left: .2em; vertical-align: -.15em; background: var(--accent); opacity: .7; animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .quip::after { animation: none; } }
 .hero-text > *:nth-child(6) { animation-delay: .3s; }
