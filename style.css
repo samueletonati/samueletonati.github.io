@@ -214,3 +214,5 @@ footer { border-top: 1px solid var(--line); }
   .rows .v { font-size: .78rem; overflow-wrap: anywhere; }
 }
 .card .tag { margin-bottom: .9rem; }
+.quip { margin-top: .9rem; font-size: .95rem; font-style: italic; color: var(--muted); letter-spacing: -.005em; }
+.hero-text > *:nth-child(6) { animation-delay: .3s; }
